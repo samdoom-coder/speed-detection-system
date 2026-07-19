@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Vehicle Speed Detection System",
+  "description": "A production-quality vehicle speed detection, tracking, and overspeed monitoring system using YOLO and OpenCV, featuring a full-stack configuration and interactive web dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
